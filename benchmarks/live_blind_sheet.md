@@ -1,9 +1,9 @@
 ### 1
-**ES** Y Miriam Galán, ¿cómo estás? ¿Conoce nuestros productos, Miriam?
+**ES** Y Marisol Demo, ¿cómo estás? ¿Conoce nuestros productos, Marisol?
 
-- **A** Y Miriam Galán，你好吗？Miriam，你了解我们的产品吗？
-- **B** 米里亚姆·加兰，你好吗？米里亚姆，你知道我们的产品吗？
-- **C** 米里亚姆·加兰，你最近好吗？米里亚姆，你了解我们的产品吗？
+- **A** Y Marisol Demo，你好吗？Marisol，你了解我们的产品吗？
+- **B** 玛丽索尔·德莫，你好吗？玛丽索尔，你知道我们的产品吗？
+- **C** 玛丽索尔·德莫，你最近好吗？玛丽索尔，你了解我们的产品吗？
 
 ### 2
 **ES** Are you able to do like the customized giveaway?
@@ -720,11 +720,11 @@
 - **C** 你可以向它们所有的人申请，当你去支付你想购买的东西时，就会给你相应的优惠券。例如，如果你购买……
 
 ### 104
-**ES** Papaya, me encanta. Le ayuda mucho a mi mami. ¡Ay, qué bueno! Qué bueno, qué bueno Miriamcita Allura. Me encanta.
+**ES** Papaya, me encanta. Le ayuda mucho a mi mami. ¡Ay, qué bueno! Qué bueno, qué bueno Marisolcita Allura. Me encanta.
 
 - **A** 木瓜，我超喜欢。对妈妈帮助很大。哎呀，太好了！太好了，Allura Belt Nalla。我超喜欢。
-- **B** 木瓜，我超喜欢！它对妈妈的帮助很大。哇，真是太好了！太好了，米里亚姆西塔·贝拉，我真的很喜欢。
-- **C** 木瓜，我非常喜欢它。它对我妈妈很有帮助。啊，太好了！太好了，Miriamcita Allura Belt Nalla。我太喜欢了。
+- **B** 木瓜，我超喜欢！它对妈妈的帮助很大。哇，真是太好了！太好了，玛丽索尔西塔·阿露拉，我真的很喜欢。
+- **C** 木瓜，我非常喜欢它。它对我妈妈很有帮助。啊，太好了！太好了，Marisolcita Allura Belt Nalla。我太喜欢了。
 
 ### 105
 **ES** No sé, ¿es así? ¿Puedo...?
@@ -748,11 +748,11 @@
 - **C** 你正在制作 Allura Belt Nalla 吗？
 
 ### 108
-**ES** Así que quiero saberlo todo. Hola Anita, hola María Bustos. Tenemos por... ¡10 segundos más!
+**ES** Así que quiero saberlo todo. Hola Anita, hola Lucía Demo. Tenemos por... ¡10 segundos más!
 
-- **A** 所以我想知道一切。嗨，安妮塔，嗨，玛丽亚·布斯托斯。我们还有……10秒钟！
-- **B** 所以我想要了解一切。你好，安妮塔，你好，玛丽亚·布斯托斯。我们还有……10秒钟！
-- **C** 所以我想知道一切。嗨，Anita，嗨，María Bustos。我们还有……10秒时间！
+- **A** 所以我想知道一切。嗨，安妮塔，嗨，露西亚·德莫。我们还有……10秒钟！
+- **B** 所以我想要了解一切。你好，安妮塔，你好，露西亚·德莫。我们还有……10秒钟！
+- **C** 所以我想知道一切。嗨，Anita，嗨，Lucía Demo。我们还有……10秒时间！
 
 ### 109
 **ES** Ah, también leche de eslarto, sal, este está vacío, mal a la puerta. Claro, puedes tomarlo con la leche que quieras o con agua, como te guste.
